@@ -22,10 +22,12 @@ This repository is a portfolio showcase: it shows how I build and test trading s
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>~21k</h3>lines of strict TypeScript</td>
-<td align="center" width="25%"><h3>322</h3>automated tests</td>
-<td align="center" width="25%"><h3>6</h3>layers, gRPC to Jito</td>
-<td align="center" width="25%"><h3>50+</h3>pre-registered studies</td>
+<td align="center" width="50%"><h3>~21k</h3>lines of strict TypeScript</td>
+<td align="center" width="50%"><h3>322</h3>automated tests</td>
+</tr>
+<tr>
+<td align="center" width="50%"><h3>6</h3>layers, gRPC to Jito</td>
+<td align="center" width="50%"><h3>50+</h3>pre-registered studies</td>
 </tr>
 </table>
 
