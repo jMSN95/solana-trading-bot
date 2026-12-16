@@ -91,7 +91,7 @@ npm run sim            # 30-minute session on a simulated market
 | **Paper bot** | Full bot with simulator and dashboard | 1–2 weeks |
 | **Live bot** | gRPC + Jito execution, risk limits, deployment | 3–4 weeks |
 
-**Payment: crypto only.** SOL or USDC on Solana (other coins on request), 50% upfront and 50% on delivery. No bank transfer, no PayPal, no card.
+**Payment: crypto only.** SOL or USDC on Solana (other coins on request), 50% upfront and 50% on delivery. No bank transfer, no PayPal, no card. Work starts, and is delivered, only once the payment has arrived and is confirmed on-chain: screenshots or "proof of transfer" don't count.
 
 I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
