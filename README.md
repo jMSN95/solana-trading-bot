@@ -16,20 +16,20 @@ This repository is a portfolio showcase: it shows how I build and test trading s
 
 [**Hire me**](#-hire-me) · [Features](#-what-it-does) · [Method](#-honest-backtesting-method) · [Quick start](#-quick-start)
 
-</div>
-
 <br>
 
 <table>
 <tr>
-<td align="center" width="50%"><h3>~21k</h3>lines of strict TypeScript</td>
-<td align="center" width="50%"><h3>322</h3>automated tests</td>
+<td align="center"><h3>~21k</h3>lines of strict TypeScript</td>
+<td align="center"><h3>322</h3>automated tests</td>
 </tr>
 <tr>
-<td align="center" width="50%"><h3>6</h3>layers, gRPC to Jito</td>
-<td align="center" width="50%"><h3>50+</h3>pre-registered studies</td>
+<td align="center"><h3>6</h3>layers, gRPC to Jito</td>
+<td align="center"><h3>50+</h3>pre-registered studies</td>
 </tr>
 </table>
+
+</div>
 
 > [!IMPORTANT]
 > **No profit promises.** This bot is here to show engineering and testing quality. Most popular memecoin strategies lose money once you count latency, fees and rug pulls, and the research below shows it. I help clients find that out *before* they risk real money.
