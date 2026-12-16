@@ -1,0 +1,49 @@
+name: Auto-reply to project requests
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  reply:
+    if: startsWith(github.event.issue.title, '[Project]') || contains(github.event.issue.labels.*.name, 'project request')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const WALLET = '2Yi7HTUe62a4pAPToNKj2oGiE1UWjkpmTRq8NpaXhb7V';
+            const body = context.payload.issue.body || '';
+            const m = body.match(/### Package\s+([^\n]+)/);
+            const pkg = m ? m[1].trim() : 'Something else';
+            const prices = {
+              'Alerts bot':     { price: '$85',  half: '$42.50', delivery: '2–3 days' },
+              'Strategy audit': { price: '$170', half: '$85',    delivery: '3–4 days' },
+              'Paper bot':      { price: '$345', half: '$172.50', delivery: '4–7 days' },
+              'Live bot':       { price: '$850', half: '$425',   delivery: '10–14 days' },
+            };
+            const p = prices[pkg];
+            const offer = p
+              ? `**${pkg}: ${p.price}** (fixed price, not negotiable). Delivery: ${p.delivery} after the upfront payment is confirmed.\n\n` +
+                `**How to start**\n` +
+                `1. Send the 50% upfront (**${p.half}**) in **SOL or USDC, on the Solana network only**, to:\n   \`${WALLET}\`\n` +
+                `2. Reply here with the transaction link (Solscan).\n` +
+                `3. Work starts as soon as the payment is **confirmed on-chain**. The other 50% is due on delivery, before the code is handed over.`
+              : `Your request doesn't match a standard package, so I'll review it and send you a fixed quote.`;
+            const msg =
+              `Thanks for your request! 👋\n\n${offer}\n\n` +
+              `**Good to know**\n` +
+              `- Payment in **crypto only** (SOL or USDC). No bank transfer, no PayPal, no card.\n` +
+              `- USDC must be sent **on Solana**. USDC sent on Ethereum, BSC or another network to this address is lost.\n` +
+              `- Screenshots or "proof of transfer" don't count: only a confirmed on-chain payment does.\n` +
+              `- No profit promises: I build and test tools, I don't sell returns.\n` +
+              `- **Never** share a private key or seed phrase with anyone, me included.\n\n` +
+              `I'll get back to you personally within **24–48 h**.\n\n` +
+              `_This is an automatic reply._`;
+            await github.rest.issues.createComment({
+              owner: context.repo.owner, repo: context.repo.repo,
+              issue_number: context.issue.number, body: msg,
+            });
