@@ -1,0 +1,37 @@
+{
+  "name": "solana-memecoin-bot-v2",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Bot memecoin Solana (pump.fun) en TypeScript — 5 couches, argent fictif uniquement (DRY_RUN).",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "sim": "DATA_SOURCE=sim tsx src/main.ts",
+    "live": "DATA_SOURCE=ws tsx src/main.ts",
+    "paper": "DATA_SOURCE=grpc tsx src/main.ts",
+    "replay": "DATA_SOURCE=replay tsx src/main.ts",
+    "benchmark": "tsx src/benchmark.ts",
+    "exits": "tsx src/exit-grid.ts",
+    "pumpswap:eval": "tsx src/pumpswap-eval.ts",
+    "duel": "tsx src/duel.ts",
+    "tournoi": "tsx src/tournoi.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/bn.js": "5.2.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@pump-fun/pump-swap-sdk": "2.2.0",
+    "@solana/spl-token": "0.4.14",
+    "@solana/web3.js": "1.98.4",
+    "@triton-one/yellowstone-grpc": "10.0.0",
+    "bn.js": "5.2.5"
+  }
+}
