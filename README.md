@@ -1,15 +1,38 @@
-# Solana trading bot: real-time engine and honest backtesting
+<div align="center">
 
-![CI](../../actions/workflows/ci.yml/badge.svg) ![Tests](https://img.shields.io/badge/tests-322%20passing-brightgreen) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue)
+<img src=".github/assets/banner.svg" alt="Solana Trading Bot: real-time engine, risk layer, honest backtesting" width="100%">
 
-![Solana bot developer](galerie/1-couverture.png)
+<br>
 
-A production-grade Solana trading bot written in strict TypeScript. It was built, run live and stress-tested on mainnet from November to December 2026.
-This repository is a **portfolio showcase**: it shows how I build and test trading systems. I'm available to build yours.
+[![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+![Tests](https://img.shields.io/badge/tests-322_passing-14F195?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-mainnet-9945FF?style=flat-square&logo=solana&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-22-339933?style=flat-square&logo=node.js&logoColor=white)
+![Payment](https://img.shields.io/badge/payment-SOL_%7C_USDC-14F195?style=flat-square&logo=solana&logoColor=white)
 
+**A production-grade Solana trading bot in strict TypeScript, built and run live on mainnet.**<br>
+This repository is a portfolio showcase: it shows how I build and test trading systems. **I'm available to build yours.**
+
+[**Hire me**](#-hire-me) · [Features](#-what-it-does) · [Method](#-honest-backtesting-method) · [Quick start](#-quick-start)
+
+</div>
+
+<br>
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>~21k</h3>lines of strict TypeScript</td>
+<td align="center" width="25%"><h3>322</h3>automated tests</td>
+<td align="center" width="25%"><h3>6</h3>layers, gRPC to Jito</td>
+<td align="center" width="25%"><h3>50+</h3>pre-registered studies</td>
+</tr>
+</table>
+
+> [!IMPORTANT]
 > **No profit promises.** This bot is here to show engineering and testing quality. Most popular memecoin strategies lose money once you count latency, fees and rug pulls, and the research below shows it. I help clients find that out *before* they risk real money.
 
-## What it does
+## ⚡ What it does
 
 | Layer | Highlights |
 | --- | --- |
@@ -20,13 +43,13 @@ This repository is a **portfolio showcase**: it shows how I build and test tradi
 | **5. Execution** | Paper executor (fees, priority fee, Jito tip, ATA rent, latency, slippage, failures) and **live executor**: Jito bundles, price protection, retry on re-read pool, dedicated wallet guard, "shadow" mode (decides without sending) |
 | **6. Monitoring** | Millisecond JSONL logs, p50/p95 latencies, PnL reports, Monte Carlo (10,000 replays), HTML dashboard, live vs. simulated comparison |
 
-## Quality
+## 🛡️ Quality
 
 - **~21,000 lines** of strict TypeScript, no `any` shortcuts on the hot path.
 - **322 automated tests**: parser, risk manager, execution, failover, replay. Run `npm run check`.
 - Secrets never logged: API keys and tokens are masked in every log line. The private key stays in a local file outside the project.
 
-## Honest backtesting method
+## 🔬 Honest backtesting method
 
 Every strategy study followed the same protocol:
 
@@ -38,9 +61,15 @@ Every strategy study followed the same protocol:
 
 More than 50 studies ran this way: sniping new pools, copy-trading top wallets, YouTube-style take-profit ladders, LP provision, trend and momentum, funding carry, and intraday patterns. The same protocol tells clients what works and what doesn't.
 
+<details>
+<summary><b>Architecture diagram</b></summary>
+<br>
+
 ![Architecture](galerie/2-architecture.png)
 
-## Quick start
+</details>
+
+## 🚀 Quick start
 
 ```bash
 npm ci
@@ -49,14 +78,20 @@ npm run check          # typecheck + 322 tests
 npm run sim            # 30-minute session on a simulated market
 ```
 
-## Hire me
+## 💼 Hire me
 
-I build Solana bots and tools, and test strategies honestly:
+<div align="center">
+<img src="galerie/4-formules.png" alt="Packages" width="90%">
+</div>
 
-- **Alerts**: wallet or new-pool tracking with Telegram alerts.
-- **Strategy audit**: a realistic replay of your strategy on real on-chain data, with a clear report.
-- **Paper bot**: a full bot with simulator and dashboard.
-- **Live bot**: gRPC + Jito execution, risk limits, deployment.
+| Package | What you get | Delivery |
+| --- | --- | --- |
+| **Alerts** | Wallet or new-pool tracking with Telegram alerts, source code | 3–5 days |
+| **Strategy audit** | Realistic replay of your strategy on real on-chain data, written report | 1 week |
+| **Paper bot** | Full bot with simulator and dashboard | 1–2 weeks |
+| **Live bot** | gRPC + Jito execution, risk limits, deployment | 3–4 weeks |
+
+**Payment: crypto only.** SOL or USDC on Solana (other coins on request), 50% upfront and 50% on delivery. No bank transfer, no PayPal, no card.
 
 I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
@@ -66,4 +101,4 @@ I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
 ### En français
 
-Bot de trading Solana en TypeScript strict : flux gRPC temps réel, décodage pump.fun et PumpSwap, exécution Jito, limites de risque et tests honnêtes (322 tests automatisés). Ce dépôt est une vitrine. Je développe des bots et j'audite des stratégies, sans promesse de gain.
+Bot de trading Solana en TypeScript strict : flux gRPC temps réel, décodage pump.fun et PumpSwap, exécution Jito, limites de risque et tests honnêtes (322 tests automatisés). Ce dépôt est une vitrine. Je développe des bots et j'audite des stratégies, sans promesse de gain. Paiement en crypto uniquement (SOL ou USDC).
