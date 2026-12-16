@@ -1,5 +1,9 @@
 # Solana trading bot: real-time engine and honest backtesting
 
+![CI](../../actions/workflows/ci.yml/badge.svg) ![Tests](https://img.shields.io/badge/tests-322%20passing-brightgreen) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue)
+
+![Solana bot developer](galerie/1-couverture.png)
+
 A production-grade Solana trading bot written in strict TypeScript. It was built, run live and stress-tested on mainnet from November to December 2026.
 This repository is a **portfolio showcase**: it shows how I build and test trading systems. I'm available to build yours.
 
@@ -33,6 +37,8 @@ Every strategy study followed the same protocol:
 5. **Concentration check**: a result must survive removing its 5 best tokens.
 
 More than 50 studies ran this way: sniping new pools, copy-trading top wallets, YouTube-style take-profit ladders, LP provision, trend and momentum, funding carry, and intraday patterns. The same protocol tells clients what works and what doesn't.
+
+![Architecture](galerie/2-architecture.png)
 
 ## Quick start
 
