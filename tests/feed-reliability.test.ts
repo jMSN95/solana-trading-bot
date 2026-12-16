@@ -281,7 +281,7 @@ test('RecoveryJob : interrompu au milieu, il reprend au curseur sans relire ce q
     return { slot: 1, meta: { err: null, logMessages: ['x'] } };
   };
   const delivered: string[] = [];
-  const job = new RecoveryJob('P', { fromSlot: 500, toSlot: 2000 }, () => false, { minIntervalMs: 0, batchSize: 200, timeoutMs: 1 });
+  const job = new RecoveryJob('P', { fromSlot: 500, toSlot: 2000 }, () => false, { minIntervalMs: 0, batchSize: 200, timeoutMs: 60_000 });
   await assert.rejects(job.run(rpc, (b) => delivered.push(...b.map((n) => n.params.result.value.signature))));
   assert.equal(delivered.length, 200, 'le lot interrompu n’est pas livré');
   fails = false;
