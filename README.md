@@ -86,12 +86,12 @@ npm run sim            # 30-minute session on a simulated market
 <img src="galerie/4-formules.png" alt="Packages" width="90%">
 </div>
 
-| Package | What you get | Price | Delivery |
-| --- | --- | --- | --- |
-| **Alerts** | Wallet or new-pool tracking with Telegram alerts, source code | **$85** | 2–3 days |
-| **Strategy audit** | Realistic replay of your strategy on real on-chain data, written report | **$170** | 3–4 days |
-| **Paper bot** | Full bot with simulator and dashboard | **$345** | 4–7 days |
-| **Live bot** | gRPC + Jito execution, risk limits, deployment | **$850** | 10–14 days |
+| Package | What you get | Price |
+| --- | --- | --- |
+| **Alerts** | Wallet or new-pool tracking with Telegram alerts, source code | **$85**<br><sub>2–3 days</sub> |
+| **Strategy audit** | Realistic replay of your strategy on real on-chain data, written report | **$170**<br><sub>3–4 days</sub> |
+| **Paper bot** | Full bot with simulator and dashboard | **$345**<br><sub>4–7 days</sub> |
+| **Live bot** | gRPC + Jito execution, risk limits, deployment | **$850**<br><sub>10–14 days</sub> |
 
 Prices are **fixed** (USD, paid in crypto). Delivery times start once the upfront payment is confirmed.
 
@@ -107,13 +107,20 @@ I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
 ### ❓ FAQ
 
-**Can I negotiate the price?** No. Prices are fixed. Bigger or custom needs get a fixed quote.<br>
-**How do I pay?** SOL or USDC, on the Solana network only. 50% upfront, 50% on delivery.<br>
-**When do you start?** As soon as the upfront payment is confirmed on-chain.<br>
-**How fast do you reply?** An automatic reply comes right away, a personal one within 24–48 h.<br>
-**Will the bot make me money?** No one can honestly promise that. I build reliable tools and test strategies on real data, often showing they lose money before you risk it.<br>
-**Do I own the code?** Yes, once the final payment is confirmed.<br>
-**Do you need my private key?** Never. The bot runs on a dedicated wallet that you control.<br>
+**Can I negotiate the price?** No. Prices are fixed. Bigger or custom needs get a fixed quote.
+
+**How do I pay?** SOL or USDC, on the Solana network only. 50% upfront, 50% on delivery.
+
+**When do you start?** As soon as the upfront payment is confirmed on-chain.
+
+**How fast do you reply?** An automatic reply comes right away, a personal one within 24–48 h.
+
+**Will the bot make me money?** No one can honestly promise that. I build reliable tools and test strategies on real data, often showing they lose money before you risk it.
+
+**Do I own the code?** Yes, once the final payment is confirmed.
+
+**Do you need my private key?** Never. The bot runs on a dedicated wallet that you control.
+
 **What won't you build?** Volume bots, fake-holder bundlers, sandwich/MEV attacks.
 
 *Code comments are in French. All rights reserved: shown as a portfolio, not licensed for reuse.*
