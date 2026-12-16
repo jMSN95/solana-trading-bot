@@ -95,6 +95,12 @@ npm run sim            # 30-minute session on a simulated market
 
 I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
+<div align="center">
+
+[![Request a project](https://img.shields.io/badge/Request_a_project-open_a_request-14F195?style=for-the-badge&logo=github&logoColor=white)](../../issues/new?template=project-request.yml)
+
+</div>
+
 *Code comments are in French. All rights reserved: shown as a portfolio, not licensed for reuse.*
 
 ---

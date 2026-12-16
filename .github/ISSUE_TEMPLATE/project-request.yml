@@ -1,0 +1,35 @@
+name: Project request
+description: Ask for a Solana bot, a strategy audit or a custom tool
+title: "[Project] "
+labels: ["project request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest. Describe your project below and I'll reply with a quote.
+        **Never paste a private key, seed phrase or API key here.** Payment is in crypto only (SOL or USDC), 50% upfront and 50% on delivery.
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      options: [Alerts bot, Strategy audit, Paper bot, Live bot, Something else]
+    validations: { required: true }
+  - type: textarea
+    id: goal
+    attributes:
+      label: What should the bot do?
+      placeholder: Strategy, markets (pump.fun, PumpSwap, Raydium...), alerts, constraints
+    validations: { required: true }
+  - type: input
+    id: budget
+    attributes:
+      label: Budget (EUR or USD)
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+  - type: input
+    id: contact
+    attributes:
+      label: How can I reach you privately? (Telegram, Discord, X)
+    validations: { required: true }
