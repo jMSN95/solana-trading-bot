@@ -8,6 +8,8 @@ A production-grade Solana trading bot written in strict TypeScript. It was built
 This repository is a **portfolio showcase**: it shows how I build and test trading systems. I'm available to build yours.
 
 > **No profit promises.** This bot is here to show engineering and testing quality. Most popular memecoin strategies lose money once you count latency, fees and rug pulls, and the research below shows it. I help clients find that out *before* they risk real money.
+>
+> **Not financial advice.** I deliver software; clients run it themselves and stay responsible for their own trading decisions. I never manage funds or ask for private keys.
 
 ## What it does
 
