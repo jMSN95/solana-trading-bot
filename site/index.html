@@ -98,7 +98,7 @@ h+='<text x="528" y="532" text-anchor="end" font-size="14" fill="var(--mut)">Not
 s.innerHTML=h;
 const S=[["Pre-registered","Rules and pass criteria written before any simulation."],["Untouched test","Train, validate, then judge once on unseen data."],["Real fills","Real latency, pool fees, price impact, rug-pull exits."],["No survivors only","Dead and delisted tokens stay in."],["Concentration","Must survive removing its 5 best tokens."]];
 document.getElementById('steps').innerHTML=S.map(([b,p],i)=>`<div><i>Step ${i+1}</i><b>${b}</b><p>${p}</p></div>`).join('');
-const P=[["Alerts","Wallet or new-pool tracking with Telegram alerts","3–5 days","from $170"],["Strategy audit","Realistic replay of your strategy on real on-chain data, written report","1 week","from $340"],["Paper bot","Full bot in paper mode, simulator and dashboard","1–2 weeks","from $690"],["Live bot","Paper bot plus gRPC and Jito execution, risk limits, deployment","3–4 weeks","from $1,700"]];
+const P=[["Alerts","Wallet or new-pool tracking with Telegram alerts","2–3 days","$85"],["Strategy audit","Realistic replay of your strategy on real on-chain data, written report","3–4 days","$170"],["Paper bot","Full bot in paper mode, simulator and dashboard","4–7 days","$345"],["Live bot","Paper bot plus gRPC and Jito execution, risk limits, deployment","10–14 days","$850"]];
 document.getElementById('pk').innerHTML=P.map(([a,b,c,d])=>`<tr><td><b>${a}</b></td><td>${b}</td><td>${c}</td><td class="p">${d}</td></tr>`).join('');
 }
 </script>

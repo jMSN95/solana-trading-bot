@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for your interest. Describe your project below and I'll reply with a quote.
-        **Never paste a private key, seed phrase or API key here.** Payment is in crypto only (SOL or USDC), 50% upfront and 50% on delivery.
+        **Never paste a private key, seed phrase or API key here.** Prices are fixed: Alerts $85 · Strategy audit $170 · Paper bot $345 · Live bot $850. Payment in crypto only (SOL or USDC, on the Solana network), 50% upfront and 50% on delivery.
   - type: dropdown
     id: package
     attributes:

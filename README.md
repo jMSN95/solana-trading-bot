@@ -86,14 +86,16 @@ npm run sim            # 30-minute session on a simulated market
 <img src="galerie/4-formules.png" alt="Packages" width="90%">
 </div>
 
-| Package | What you get | Delivery |
-| --- | --- | --- |
-| **Alerts** | Wallet or new-pool tracking with Telegram alerts, source code | 3–5 days |
-| **Strategy audit** | Realistic replay of your strategy on real on-chain data, written report | 1 week |
-| **Paper bot** | Full bot with simulator and dashboard | 1–2 weeks |
-| **Live bot** | gRPC + Jito execution, risk limits, deployment | 3–4 weeks |
+| Package | What you get | Price | Delivery |
+| --- | --- | --- | --- |
+| **Alerts** | Wallet or new-pool tracking with Telegram alerts, source code | **$85** | 2–3 days |
+| **Strategy audit** | Realistic replay of your strategy on real on-chain data, written report | **$170** | 3–4 days |
+| **Paper bot** | Full bot with simulator and dashboard | **$345** | 4–7 days |
+| **Live bot** | gRPC + Jito execution, risk limits, deployment | **$850** | 10–14 days |
 
-**Payment: crypto only.** SOL or USDC on Solana (other coins on request), 50% upfront and 50% on delivery. No bank transfer, no PayPal, no card. Work starts, and is delivered, only once the payment has arrived and is confirmed on-chain: screenshots or "proof of transfer" don't count.
+Prices are **fixed** (USD, paid in crypto). Delivery times start once the upfront payment is confirmed.
+
+**Payment: crypto only.** SOL or USDC, sent on the **Solana network only**, 50% upfront and 50% on delivery. No bank transfer, no PayPal, no card. Work starts, and is delivered, only once the payment has arrived and is confirmed on-chain: screenshots or "proof of transfer" don't count.
 
 I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
@@ -103,10 +105,21 @@ I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
 </div>
 
+### ❓ FAQ
+
+**Can I negotiate the price?** No. Prices are fixed. Bigger or custom needs get a fixed quote.<br>
+**How do I pay?** SOL or USDC, on the Solana network only. 50% upfront, 50% on delivery.<br>
+**When do you start?** As soon as the upfront payment is confirmed on-chain.<br>
+**How fast do you reply?** An automatic reply comes right away, a personal one within 24–48 h.<br>
+**Will the bot make me money?** No one can honestly promise that. I build reliable tools and test strategies on real data, often showing they lose money before you risk it.<br>
+**Do I own the code?** Yes, once the final payment is confirmed.<br>
+**Do you need my private key?** Never. The bot runs on a dedicated wallet that you control.<br>
+**What won't you build?** Volume bots, fake-holder bundlers, sandwich/MEV attacks.
+
 *Code comments are in French. All rights reserved: shown as a portfolio, not licensed for reuse.*
 
 ---
 
 ### En français
 
-Bot de trading Solana en TypeScript strict : flux gRPC temps réel, décodage pump.fun et PumpSwap, exécution Jito, limites de risque et tests honnêtes (322 tests automatisés). Ce dépôt est une vitrine. Je développe des bots et j'audite des stratégies, sans promesse de gain. Paiement en crypto uniquement (SOL ou USDC).
+Bot de trading Solana en TypeScript strict : flux gRPC temps réel, décodage pump.fun et PumpSwap, exécution Jito, limites de risque et tests honnêtes (322 tests automatisés). Ce dépôt est une vitrine. Je développe des bots et j'audite des stratégies, sans promesse de gain. Prix fixes de 85 $ à 850 $. Paiement en crypto uniquement (SOL ou USDC sur le réseau Solana).
